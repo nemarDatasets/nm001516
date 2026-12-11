@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
+  "modality": "nirs",
+  "n_subjects": 17,
+  "n_recordings": 170,
+  "recording_hours": 2.126583
+}
