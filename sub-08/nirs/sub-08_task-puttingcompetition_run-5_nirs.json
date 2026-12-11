@@ -1,0 +1,59 @@
+{
+  "TaskName": "puttingcompetition",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 112,
+  "NIRSSourceOptodeCount": 56,
+  "NIRSDetectorOptodeCount": 56,
+  "RecordingDuration": 45.3,
+  "RecordingType": "epoched",
+  "Manufacturer": "NeU",
+  "ManufacturersModelName": "WOT-HS",
+  "FactsProvenance": {
+    "device": {
+      "Value": "NeU WOT-HS",
+      "Confidence": "paper",
+      "Source": "associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Materials and method > fNIRS measurements)",
+      "Quote": "A multichannel fNIRS device (WOT-HS, NeU Inc., Japan) was used to measure optical signals associated with hemodynamic changes at a sampling rate of 10 Hz across 56 channels covering the frontal cortex",
+      "Note": "release scripts: 'CH = 34; % Number of WOT-HS channels' (standard-distance channels)"
+    },
+    "wavelengths": {
+      "Value": [
+        730,
+        850
+      ],
+      "Confidence": "paper",
+      "Source": "associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Materials and method > fNIRS measurements)",
+      "Quote": "Channels 1 to 34 measured optical changes using a light-emitting diode (LED) illuminator (wavelengths of 730 and 850 nm) and a standard-distance detector spaced 30 mm apart. Channels 35-56 used an LED illuminator with the same wavelengths and a short-distance detector spaced 21.2 mm apart.",
+      "Note": "files hold Oxy-/Deoxy-Hb only; the wavelengths fill the SNIRF probe"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "every hdata_IDxx.mat: samplingperiod",
+      "Quote": "samplingperiod 100 (ms) in both cells of all 17 header files",
+      "Note": "paper: 'at a sampling rate of 10 Hz'"
+    },
+    "hb_unit": {
+      "Value": "mM*mm",
+      "Confidence": "paper",
+      "Source": "associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Data Analysis > Brain activation and performance)",
+      "Quote": "putting trials in which baseline-corrected Oxy-Hb or Deoxy-Hb signals showed abrupt changes > 0.2 mM·mm within a 0.2-s interval during the focus period were excluded as motion artifacts",
+      "Note": "the release script step3_preprocessing.m applies this rule to the released data with 'threshold = 0.2' on the stored values, so the values are in mM*mm (POTATo / Hitachi-family concentration x path length); per-block sd 0.10-0.51 (mean over channels 1-34, job g3c-z17499031-insp3)"
+    },
+    "channel_kinds": {
+      "Value": "data kind 1 = Oxy-Hb (HbO), kind 2 = Deoxy-Hb (HbR), kind 3 = Total-Hb (not converted, = HbO + HbR); kinds 4-207 = deep/shallow components per channel group (not converted)",
+      "Confidence": "stated",
+      "Source": "every hdata_IDxx.mat: TAGs.DataTag; release script step1_separate_dataset_deep_and_shallow.m",
+      "Quote": "DataTag {'Oxy', 'Deoxy', 'Total', 'chG1 DpOxy', 'chG1 ShOxy', 'chG1 DpDeoxy', 'chG1 ShDeoxy', 'chG1 DpTotal', 'chG1 ShTotal', ..., 'chG34 ShTotal'}; 'HB = 3; % Type of hemoglobin signals, 1. Oxy-Hb, 2. Deoxy-Hb, 3. Total-Hb'"
+    },
+    "layout": {
+      "Value": "POTATo block data: data_IDxx.mat = cell {1 x 2} (competition, practice), each blocks (5) x time (451-462 samples) x channels (56) x kinds (207); hdata_IDxx.mat = matching cell of header structs (stim, stimTC, stimTC2 per-block marker rows, flag, samplingperiod, TAGs)",
+      "Confidence": "stated",
+      "Source": "Golf_Putting_Experiment.zip fNIRS_Data/POTATo_Preprocessed_Data (inspected in Jobs g3c-z17499031-insp, -insp2, -insp3); release script step1",
+      "Quote": "data_2019_SBFR_ID01{1} float64 (5, 452, 56, 207); data{1,1} = HP_ (Competition session), data{1,2} = LP_ (Practice session)"
+    }
+  },
+  "EpochLength": 45.3,
+  "NIRSPlacementScheme": "montage according to the 10-20 system, over frontal cortex (see README)",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

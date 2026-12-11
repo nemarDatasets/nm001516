@@ -1,0 +1,47 @@
+{
+  "Name": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Hiyama, Ryosuke",
+    "Nakata, Norito",
+    "Inoue, Ren",
+    "Manai, Takahiro",
+    "Hirata, Tatsuo",
+    "Sato, Hiroki"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.17499032",
+    "https://zenodo.org/records/17499032",
+    "https://doi.org/10.64898/2026.07.13.737385"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. README: 'data_IDXX.mat - Data preprocessed from optical signal to hemoglobin concentraion signal by OpenPOTATo'. Paper: POTATo ver. 3.8.51, modified Beer-Lambert law, third-order Butterworth band-pass 0.01-0.1 Hz, skin blood flow separation (Funane et al. 2014), then segmentation into 45 s epochs (2 s before and 33 s after the onset of the 10 s focus period) with the 2 s pre-focus baseline subtracted. The continuous recordings and the optical (raw) data are not in the release."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "d77fea5708",
+      "CodeURL": "https://github.com/nemarDatasets/nm000900/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/17499032",
+      "DOI": "10.5281/zenodo.17499032",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.07.13.737385).",
+  "EthicsApprovals": [
+    "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128) approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)"
+  ],
+  "Funding": [
+    "Japan Society for the Promotion of Science, 20K11367",
+    "Japan Society for the Promotion of Science, JP20K11367"
+  ],
+  "Version": "1.0.0"
+}
