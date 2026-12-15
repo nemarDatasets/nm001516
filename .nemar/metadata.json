@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activation in 17 male, right-handed, golf-inexperienced students performing golf putting under practice and competition (psychological pressure) conditions. The released data are hemoglobin concentration signals preprocessed with OpenPOTATo and segmented into 45 s epochs around a 10 s focus period. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
+  "methods_description": "fNIRS was recorded with a NeU WOT-HS device at 10 Hz. Optical signals were converted to hemoglobin concentration with POTATo (modified Beer-Lambert law), band-pass filtered at 0.01-0.1 Hz (third-order Butterworth), and separated for skin blood flow. Data were segmented into 45 s epochs (2 s before to 33 s after the focus onset) with the 2 s pre-focus baseline subtracted.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hiyama, Ryosuke": {
       "orcid": "0009-0002-4303-3817",
@@ -36,6 +41,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "golf putting"
+    },
+    {
+      "term": "psychological pressure"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "motor performance"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17499032",
@@ -67,43 +92,20 @@
       "award_number": "JP20K11367"
     }
   ],
-  "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "123 MB (171 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortex activation in 17 inexperienced young male participants performing golf putting under practice and psychological-pressure (competition) conditions. The released data are hemoglobin concentration signals (HbO/HbR) preprocessed with POTATo and segmented into 45 s epochs around a 10 s focus period. They are converted to BIDS-NIRS (SNIRF) from the original Zenodo release.",
-  "methods_description": "fNIRS was recorded with a NeU WOT-HS device at 10 Hz. Optical signals were converted to hemoglobin concentrations with POTATo using the modified Beer-Lambert law, third-order Butterworth band-pass filtering (0.01-0.1 Hz) and skin blood flow separation. Data were segmented into 45 s epochs (2 s before and 33 s after the onset of the focus period) with the 2 s pre-focus baseline subtracted.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "golf putting"
-    },
-    {
-      "term": "psychological pressure"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "motor performance"
-    }
   ],
   "source_hash": "c1f67ec89564834b501fbe33d016ab3e0d1e42e5ed80b910583824f35622509b"
 }
