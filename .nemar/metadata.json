@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activation in 17 male, right-handed, golf-inexperienced students performing golf putting under practice and competition (psychological pressure) conditions. The released data are hemoglobin concentration signals preprocessed with OpenPOTATo and segmented into 45 s epochs around a 10 s focus period. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
-  "methods_description": "fNIRS was recorded with a NeU WOT-HS device at 10 Hz. Optical signals were converted to hemoglobin concentration with POTATo (modified Beer-Lambert law), band-pass filtered at 0.01-0.1 Hz (third-order Butterworth), and separated for skin blood flow. Data were segmented into 45 s epochs (2 s before to 33 s after the focus onset) with the 2 s pre-focus baseline subtracted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortex activation in 17 healthy male participants performing golf putting under practice and psychological-pressure (competition) conditions. The released data are hemoglobin concentration signals (HbO/HbR) preprocessed with POTATo and segmented into 45 s epochs around a 10 s focus period. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
+  "methods_description": "fNIRS was recorded at 10 Hz with a NeU WOT-HS device during golf putting practice and competition tasks. Optical signals were converted to hemoglobin concentration using the modified Beer-Lambert law in POTATo, band-pass filtered (0.01-0.1 Hz, third-order Butterworth), and corrected for skin blood flow. They were then segmented into 45 s epochs (2 s before to 33 s after the onset of the 10 s focus period) with the 2 s pre-focus baseline subtracted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -55,7 +55,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
       "term": "motor performance"
@@ -105,7 +105,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "c1f67ec89564834b501fbe33d016ab3e0d1e42e5ed80b910583824f35622509b"
+  "source_hash": "97cf9f99fdadf2cdcc529584f6fa88775a77981ffdc6dfb9cdd6c657d83b3b53"
 }
