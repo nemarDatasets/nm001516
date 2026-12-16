@@ -97,14 +97,11 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 97.5 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 102 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 52.2 uM (outside 0.005-50.0 uM); magnitudes f); channel layout CONSISTENT, 0 outlier recordings.
 
 ## Paper and verification
 
 - Paper: https://doi.org/10.64898/2026.07.13.737385
 - Association with this dataset: confirmed (data statement: Zenodo dataset record of the same golf-putting fNIRS study / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.17499032 and doi 10.64898 [...]; N: 20 recorded, 3 could not be processed, 17 analysed / deposit 17 sub-* folders, 170 epoch recordings; task: putting practice and competition sessions (5 putts each) / deposit TaskName puttingpractice (85) and puttingcompetition (85); device: WOT-HS (NeU), 10 Hz, 56 channels (34 at 30 mm, 22 short at 21.2 mm), 730/850 nm / deposit NeU WOT-HS, 10 Hz, 56 channels (table export); authors: Hiyama R et al. (bioRxiv 2026) / deposit Authors: Hiyama, Ryosuke; Nakata, Norito; Inoue, Ren; Manai, Takahiro; Hirata, Tatsuo; Sato, Hiroki).
-- Checked against this deposit at commit de04bb551b75 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - No copy of the paper in this deposit: the licence of the available copy (unknown) does not allow redistribution; citation and short quotes only.
 - Agrees (3): device.make (NeU); device.model (WOT-HS); device.sampling_rate_hz (10).
 - Filled in from the paper (2): NIRSPlacementScheme = montage according to the 10-20 system, over frontal cortex (see README) in *_nirs.json (170 files) (doi:10.64898/2026.07.13.737385, page 4, paragraph 12; rule: descriptive); EthicsApprovals = The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Aca [...] in dataset_description.json (doi:10.64898/2026.07.13.737385, page 3, paragraph 8).
