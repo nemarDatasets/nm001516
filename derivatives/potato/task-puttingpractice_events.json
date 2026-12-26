@@ -1,19 +1,20 @@
 {
+  "Description": "One focus period per putting trial, derived from the POTATo stimTC2 markers.",
   "onset": {
-    "Description": "Onset of the event relative to the first sample of the recording",
+    "Description": "Time from the beginning of the epoch to the first focus marker.",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the focus period; n/a in the one block whose marker row holds three markers",
+    "Description": "Interval between the two markers. A trial with three markers has no unambiguous duration.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Trial phase marked in the source header files",
+    "Description": "Phase of the putting trial.",
     "Levels": {
-      "focus": "10 s focus period devoted to putting"
+      "focus": "Period devoted to putting."
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Numeric code for the focus event."
   }
 }

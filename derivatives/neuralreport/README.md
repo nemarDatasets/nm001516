@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset`.
+Automated signal quality and feasibility summary for `Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset (processed epochs)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

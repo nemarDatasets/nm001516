@@ -1,3 +1,8 @@
+1.1.1	2026-12-26
+  - Documented observed epoch and focus durations, trailing padding and cohort exclusions for Zenodo 10.5281/zenodo.17499032.
+  - Included the complete approval and consent sentence and clarified which hemoglobin signals were converted.
+  - Regenerated NeuralReport for all 170 processed epochs and documented the event markers.
+
 1.1.0	2026-12-26
   - Moved all processed, epoched recordings from sub-*/nirs/ at the top level to derivatives/potato/, with its own derivative dataset_description.json. Signal files are unchanged.
   - Described the POTATo processing in GeneratedBy and rewrote the README.

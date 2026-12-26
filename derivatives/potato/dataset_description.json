@@ -20,11 +20,11 @@
     {
       "Name": "POTATo",
       "Version": "3.8.51",
-      "Description": "Processing by the original authors before release: optical signals converted to Oxy-Hb and Deoxy-Hb with the modified Beer-Lambert law, third-order Butterworth band-pass 0.01-0.1 Hz, skin blood flow separation (Funane et al. 2014), segmentation into 45 s epochs (from 2 s before to 33 s after the 10 s focus period) and subtraction of the 2 s pre-focus baseline. The continuous and optical recordings are not in the release."
+      "Description": "The authors converted optical data to hemoglobin signals with the modified Beer–Lambert law, applied a third-order Butterworth band-pass filter (0.01–0.1 Hz), separated superficial and deep components for channels 1–34, segmented trials into nominal 45 s epochs and used a 2 s pre-focus baseline."
     },
     {
       "Name": "BIDS-NIRS conversion",
-      "Description": "Each released epoch was written to one SNIRF file without changing sample values."
+      "Description": "Each trial retains the Oxy-Hb and Deoxy-Hb channels from the first two signal types in the released arrays. Conversion omitted trailing all-NaN padding and preserved the 10 Hz sampling rate. The separately computed deep and shallow components are excluded."
     }
   ],
   "SourceDatasets": [
@@ -36,10 +36,10 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.07.13.737385).",
   "EthicsApprovals": [
-    "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)"
+    "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128), and all participants provided written informed consent prior to their participation."
   ],
   "Funding": [
     "Japan Society for the Promotion of Science, JP20K11367"
   ],
-  "Version": "1.1.0"
+  "Version": "1.1.1"
 }
