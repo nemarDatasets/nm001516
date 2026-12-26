@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "A derivative fNIRS dataset of processed, epoched frontal-cortex Oxy-Hb and Deoxy-Hb signals from 17 participants performing golf putting in a practice session and in a competition session with prize money. It contains 170 SNIRF recordings with 56 measurement channels sampled at 10 Hz, converted to BIDS from a previously released Zenodo record. The data support study of prefrontal activation related to putting performance under psychological pressure.",
-  "methods_description": "Data were recorded with a NeU WOT-HS fNIRS system (730 and 850 nm) at 10 Hz using the 10-20 system with channel 18 at the center. Signals were processed in POTATo 3.8.51: modified Beer-Lambert conversion, third-order Butterworth band-pass filtering (0.01-0.1 Hz), and segmentation into nominal 45 s epochs with a 2 s pre-focus baseline. Each session consisted of 5 putting trials, each with a 10 s focus period.",
+  "description": "Processed, epoched frontal-cortex fNIRS recordings (Oxy-Hb and Deoxy-Hb) from 17 male students performing golf putting in a practice session and in a competition session with prize money, designed to induce psychological pressure. The derivative BIDS dataset contains 170 SNIRF recordings with 112 channels each, sampled at 10 Hz, including short-distance channels. It was converted from a Zenodo release preprocessed with POTATo.",
+  "methods_description": "Recordings were acquired with a NeU WOT-HS fNIRS system (730 and 850 nm) using the 10-20 system with channel 18 at the center. Channels 1-34 have 30 mm source-detector distance and channels 35-56 are short-distance (21.2 mm). Signals were converted with the modified Beer-Lambert law and band-pass filtered (0.01-0.1 Hz, third-order Butterworth). Superficial and deep components were separated, and signals were segmented into 45 s epochs with a 2 s pre-focus baseline. Each session had 5 putting trials with a focus-period event.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -105,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c51cdf13fcc5f8f3e6cf7fafe644e33e6cbffbf1246c324bb6fe3f5775a25d4a"
+  "source_hash": "c9985584adada31fc210dbdcfd7efc54704e2069cadf822f88c5834989ee2f2e"
 }
