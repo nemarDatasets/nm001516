@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "Processed, epoched frontal-cortex fNIRS recordings (Oxy-Hb and Deoxy-Hb) from 17 male students performing golf putting in a practice session and in a competition session with prize money, designed to induce psychological pressure. The derivative BIDS dataset contains 170 SNIRF recordings with 112 channels each, sampled at 10 Hz, including short-distance channels. It was converted from a Zenodo release preprocessed with POTATo.",
-  "methods_description": "Recordings were acquired with a NeU WOT-HS fNIRS system (730 and 850 nm) using the 10-20 system with channel 18 at the center. Channels 1-34 have 30 mm source-detector distance and channels 35-56 are short-distance (21.2 mm). Signals were converted with the modified Beer-Lambert law and band-pass filtered (0.01-0.1 Hz, third-order Butterworth). Superficial and deep components were separated, and signals were segmented into 45 s epochs with a 2 s pre-focus baseline. Each session had 5 putting trials with a focus-period event.",
+  "description": "This derivative dataset provides processed, epoched frontal-cortex fNIRS signals (oxygenated and deoxygenated hemoglobin) from 17 participants performing golf putting in a practice session and in a competition session with prize money to induce psychological pressure. It comprises 170 SNIRF recordings with 112 channels each, sampled at 10 Hz. The data were converted to BIDS from a Zenodo release that had been preprocessed in POTATo with band-pass filtering and baseline correction.",
+  "methods_description": "fNIRS was recorded with a NeU WOT-HS system (730 and 850 nm) using the 10-20 system with channel 18 at the center. Channels 1-34 have a 30 mm source-detector distance and channels 35-56 are short-distance channels (21.2 mm). Each session contained 5 putting trials with a roughly 10 s focus period. Signals were converted to hemoglobin changes with the modified Beer-Lambert law, band-pass filtered at 0.01-0.1 Hz, segmented into 45 s epochs, and baseline-corrected with a 2 s pre-focus baseline.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -105,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c9985584adada31fc210dbdcfd7efc54704e2069cadf822f88c5834989ee2f2e"
+  "source_hash": "28afbd55f1cda37104f1d9e7bdc6d59a58f6c3c40819cd691b7c9f51b3796975"
 }
