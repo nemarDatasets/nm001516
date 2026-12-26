@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the focus period; n/a in the one block whose marker row holds three markers",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial phase marked in the source header files",
+    "Levels": {
+      "focus": "10 s focus period devoted to putting"
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  }
+}

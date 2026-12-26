@@ -18,14 +18,13 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "Depositor processing (as released)",
-      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. README: 'data_IDXX.mat - Data preprocessed from optical signal to hemoglobin concentraion signal by OpenPOTATo'. Paper: POTATo ver. 3.8.51, modified Beer-Lambert law, third-order Butterworth band-pass 0.01-0.1 Hz, skin blood flow separation (Funane et al. 2014), then segmentation into 45 s epochs (2 s before and 33 s after the onset of the 10 s focus period) with the 2 s pre-focus baseline subtracted. The continuous recordings and the optical (raw) data are not in the release."
+      "Name": "POTATo",
+      "Version": "3.8.51",
+      "Description": "Processing by the original authors before release: optical signals converted to Oxy-Hb and Deoxy-Hb with the modified Beer-Lambert law, third-order Butterworth band-pass 0.01-0.1 Hz, skin blood flow separation (Funane et al. 2014), segmentation into 45 s epochs (from 2 s before to 33 s after the 10 s focus period) and subtraction of the 2 s pre-focus baseline. The continuous and optical recordings are not in the release."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "d77fea5708",
-      "CodeURL": "https://github.com/nemarDatasets/nm000900/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "BIDS-NIRS conversion",
+      "Description": "Each released epoch was written to one SNIRF file without changing sample values."
     }
   ],
   "SourceDatasets": [
@@ -37,11 +36,10 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.07.13.737385).",
   "EthicsApprovals": [
-    "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128) approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)"
+    "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)"
   ],
   "Funding": [
-    "Japan Society for the Promotion of Science, 20K11367",
     "Japan Society for the Promotion of Science, JP20K11367"
   ],
-  "Version": "1.0.1"
+  "Version": "1.1.0"
 }

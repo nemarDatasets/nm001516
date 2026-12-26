@@ -1,122 +1,60 @@
 # Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset
 
-## What this dataset is
+This is a derivative dataset. It holds processed, epoched frontal-cortex fNIRS signals (Oxy-Hb and Deoxy-Hb) from 17 participants who putted golf balls in a practice session and in a competition session with prize money. There are 170 recordings in SNIRF format, 2.13 hours in total, with 112 channels each (56 measurement channels x 2 hemoglobin types) sampled at 10 Hz.
 
-BIDS (derivative) fNIRS dataset: Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset. This deposit contains 17 participant(s); 170 SNIRF recording(s); task(s): puttingcompetition, puttingpractice. Source record: https://zenodo.org/records/17499032.
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-Associated preprint: Hiyama et al. (2026). An Exploratory Study of Prefrontal Cortex Activation Related to Golf Putting Performance Under Psychological Pressure: A Functional Near-infrared Spectroscopy Approach. https://doi.org/10.64898/2026.07.13.737385
-
-## Dataset type: derivative
-
-- Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. README: 'data_IDXX.mat - Data preprocessed from optical signal to hemoglobin concentraion signal by OpenPOTATo'. Paper: POTATo ver. 3.8.51, modified Beer-Lambert law, third-order Butterworth band-pass 0.01-0.1 Hz, skin blood flow separation (Funane et al. 2014), then segmentation into 45 s epochs (2 s before and 33 s after the onset of the 10 s focus period) with the 2 s pre-focus baseline subtracted. The continuous recordings and the optical (raw) data are not in the release.
-- dataset_description.json therefore says DatasetType "derivative", with this statement in GeneratedBy.
-- Each released epoch (trial segment) is its own run (sidecar RecordingType "epoched"); epochs are separate segments, they were not joined, and the time between them is not in the release.
-
-
-## Citation and contact
-
-Hiyama, Ryosuke, Nakata, Norito, Inoue, Ren, Manai, Takahiro, Hirata, Tatsuo, Sato, Hiroki. "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset". https://zenodo.org/records/17499032. This deposit is a preserving BIDS structure BIDS conversion of that release.
+The source release has no continuous or optical (raw) recordings, so there are no `sub-*` folders at the top level. All signals are in `derivatives/potato/`.
 
 ## Source
 
-- Repository: zenodo (zenodo:17499031)
-- Dataset DOI: https://doi.org/10.5281/zenodo.17499032
-- Also cited: https://doi.org/10.5281/zenodo.17499032
-- Also cited: https://doi.org/10.64898/2026.07.13.737385
-- URL: https://zenodo.org/records/17499032
-- Creators (repository metadata): Hiyama, Ryosuke; Nakata, Norito; Inoue, Ren; Manai, Takahiro; Hirata, Tatsuo; Sato, Hiroki
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0
-- Associated paper: doi:10.64898/2026.07.13.737385 (An Exploratory Study of Prefrontal Cortex Activation Related to Golf Putting Performance Under Psychological Pressure: A Functional Near-infrared Spectroscopy Approach (Hiyama et al. 2026, bioRxiv preprint)) [dataset config (reviewed)]
+- Record: https://zenodo.org/records/17499032 (version 1, DOI 10.5281/zenodo.17499032), licence CC-BY-4.0
+- Creators: Ryosuke Hiyama, Norito Nakata, Ren Inoue, Takahiro Manai, Tatsuo Hirata, Hiroki Sato
+- Paper: Hiyama et al. (2026), An Exploratory Study of Prefrontal Cortex Activation Related to Golf Putting Performance Under Psychological Pressure: A Functional Near-infrared Spectroscopy Approach, bioRxiv preprint, https://doi.org/10.64898/2026.07.13.737385
 
+Please cite both the record and the paper.
 
-## Licence and ethics status (2026-12-01)
+## Layout
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128); approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128).
+- `derivatives/potato/`: the processed recordings as a BIDS derivative, with its own `dataset_description.json` (`DatasetType` "derivative"), `participants.tsv` and one `nirs/` folder per subject.
+- `derivatives/neuralreport/`: automated signal quality report on the same 170 recordings.
 
+## Processing done by the original authors
 
-## At a glance
+The signals were processed in POTATo 3.8.51 before release:
 
-- 17 participant(s); 170 SNIRF recording(s); task(s): puttingcompetition, puttingpractice; device (sidecar): NeU WOT-HS; sampling 10.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
+1. Optical signals converted to hemoglobin signals with the modified Beer-Lambert law.
+2. Third-order Butterworth band-pass filter, 0.01-0.1 Hz.
+3. Skin blood flow separation (Funane et al. 2014).
+4. Segmentation into 45 s epochs, from 2 s before to 33 s after the 10 s focus period.
+5. Subtraction of the 2 s pre-focus baseline.
 
-## Contents of this copy
-
-- Recordings converted: 170 of 170 selected (table files in the release); subjects: 17; total duration: 2.127 h.
-- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
-- 17 files were selected from the archive's own member list, because the census inventory lists at most 3000 entries of this release.
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 4, '': 1, 'xlsx': 1}. They stay available from the source repository.
-- Not converted: the Total-Hb kind (equal to Oxy + Deoxy within 7.5e-8 in every block of every file, job g3c-z17499031-insp3) and the 204 separated kinds 'chG<k> Dp*/Sh*' (deep and shallow components of channels 1-34 from the Funane et al. 2014 ICA method with the short-distance channels, paper Table 2; for the channels checked (sub-04, channels 1-3) Dp + Sh equals the Oxy signal of channel k within 1e-16); the header fields flag (POTATo per-block channel flags) and TAGs (export file names, empty age/sex fields); Golf_Performance_Data.xlsx (putting error values per participant and trial); the MATLAB analysis scripts step1-step4.
-- Tasks (BIDS task labels): puttingcompetition, puttingpractice.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 9520, 'NIRSCWHBR': 9520}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+The conversion to SNIRF did not filter, resample or rescale anything. It only left out trailing samples that are NaN in every channel, where the recording ended before the epoch did (3 to 23 samples, always in the fifth trial of a session).
 
 ## Participants
 
-- participants.tsv lists the 17 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Paper: twenty male right-handed students (mean age 21.3 ± 1.3 years), inexperienced in golf; 17 have fNIRS data in the release. No per-participant table is released (header age/sex fields are empty).
+The paper reports twenty male right-handed students (mean age 21.3 +/- 1.3 years) inexperienced in golf. The release has fNIRS data for 17 of them; numbers 07, 09 and 11 are absent. It gives no per-participant age or sex, so `participants.tsv` lists only `participant_id`.
 
-## Conversion
+## Tasks, runs and events
 
-- Epoch-only release files (each epoch written as its own run) were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled by this conversion (the released files are already processed by the depositor, see Dataset type). The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: 11 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 12 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 13 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 15 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 16 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 17 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 18 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 19 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 21 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 22 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 23 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 3 marker samples in this block (samples [20, 28, 369]): event onset = the first, duration n/a; 3 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 4 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 5 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 7 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; 8 trailing samples are NaN in every channel (block cut by the end of the recording) and are left out; channels [37, 38, 45, 46] are zero in every sample of this block (as released); channels [39, 40, 43, 44] are zero in every sample of this block (as released); channels [51, 52] are zero in every sample of this block (as released); event from the block marker row (header stimTC2): onset = first marker sample, duration = second marker sample - first (when the row holds exactly two markers); hemoglobin values are in mM.mm (concentration x path length) as released (stated by the associated paper (associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Data Analysis > Brain activation and performance))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; one POTATo block per run (cell 1, block 1 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 1, block 2 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 1, block 3 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 1, block 4 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 1, block 5 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 2, block 1 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 2, block 2 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 2, block 3 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 2, block 4 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; one POTATo block per run (cell 2, block 5 of 5); time = sample index x samplingperiod 100 ms (header) from the first block sample; the gaps between blocks are not in the release; probe wavelengths [730.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Materials and method > fNIRS measurements)); signal arrays without a probe layout: source/detector indices are the channel numbers.
+- `task-puttingpractice`: practice session. `task-puttingcompetition`: competition session.
+- Each session has 5 putting trials. `run-1` to `run-5` is the trial number, and each run is one separate epoch. The time between epochs is not in the release.
+- Each run has one event, `focus`: the 10 s focus period devoted to putting, starting 2.0 s after the start of the epoch. In sub-17, `task-puttingpractice`, run 1, the source has three markers instead of two, so the duration is n/a.
 
-## Data provenance
+## Recordings
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+- Device: NeU WOT-HS, wavelengths 730 and 850 nm.
+- Channels 1-34 have a source-detector distance of 30 mm; channels 35-56 are short-distance channels (21.2 mm).
+- Values are in mM.mm (concentration x path length).
+- The release gives no source-detector pairs or optode positions. Source and detector numbers therefore repeat the channel number, and coordinates are n/a.
+- These short-distance channels are zero in every sample, as released: sub-04 channels 39, 40, 43, 44; sub-17 channels 37, 38, 45, 46; sub-20 channels 51, 52.
 
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Device | NeU WOT-HS | associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Materials and method > fNIRS measurements) | A multichannel fNIRS device (WOT-HS, NeU Inc., Japan) was used to measure optical signals associated with hemodynamic changes at a sampling rate of 10 Hz across 56 channels covering the frontal cortex | paper |
-| Wavelengths (nm) | 730, 850 | associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Materials and method > fNIRS measurements) | Channels 1 to 34 measured optical changes using a light-emitting diode (LED) illuminator (wavelengths of 730 and 850 nm) and a standard-distance detector spaced 30 mm apart. Channels 35-56 used an LED illuminator with the same wavelengths and a short-distance detector spaced 21.2 mm apart. | paper |
-| Sampling frequency (Hz) | 10.0 | every hdata_IDxx.mat: samplingperiod | samplingperiod 100 (ms) in both cells of all 17 header files | stated |
-| Hemoglobin unit | mM*mm | associated paper Hiyama et al. 2026 (bioRxiv preprint; DOI in README Source / ReferencesAndLinks) (Data Analysis > Brain activation and performance) | putting trials in which baseline-corrected Oxy-Hb or Deoxy-Hb signals showed abrupt changes > 0.2 mM·mm within a 0.2-s interval during the focus period were excluded as motion artifacts | paper |
-| Channel kinds | data kind 1 = Oxy-Hb (HbO), kind 2 = Deoxy-Hb (HbR), kind 3 = Total-Hb (not c... | every hdata_IDxx.mat: TAGs.DataTag; release script step1_separate_dataset_deep_and_shallow.m | DataTag {'Oxy', 'Deoxy', 'Total', 'chG1 DpOxy', 'chG1 ShOxy', 'chG1 DpDeoxy', 'chG1 ShDeoxy', 'chG1 DpTotal', 'chG1 ShTotal', ..., 'chG34 ShTotal'}; 'HB = 3; % Type of hemoglobin signals, 1. Oxy-Hb, 2. Deoxy-Hb, 3. Total-Hb' | stated |
+## Not converted
 
-- Device: release scripts: 'CH = 34; % Number of WOT-HS channels' (standard-distance channels)
-- Wavelengths (nm): files hold Oxy-/Deoxy-Hb only; the wavelengths fill the SNIRF probe
-- Sampling frequency (Hz): paper: 'at a sampling rate of 10 Hz'
+These parts of the source release stay available from the Zenodo record:
 
-## Optode positions
+- Total-Hb, which equals Oxy-Hb + Deoxy-Hb.
+- The separated deep and shallow components of channels 1-34.
+- The putting error table (one XLSX file) and four MATLAB analysis scripts.
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+## Ethics
 
-## Events
-
-- 170 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- One event per run, trial_type 'focus': the 10 s focus period devoted to putting, from the block marker row of the header file (stimTC2): onset = first marker sample (sample 20 = 2.0 s after the epoch start in every block), duration = second marker sample - first (9.4-11.1 s in 169 of the 170 blocks). In one block (sub-17, task-puttingpractice run 1) the marker row holds three markers (samples 20, 28, 369): its event has the onset of the first marker and duration n/a. Paper: 'Each trial lasted 45 s, consisting of a 5-s rest period, a 10-s focus period devoted to putting, and a 30-s rest period. ... auditory cues at the beginning and end of the focus period. Participants were instructed to begin putting immediately after the second cue'.
-
-## Known gaps
-
-- Epoch-only release: each run is one 45 s POTATo block (5 putting trials per condition, run = trial number); the gaps between blocks and the rest of the recording are not in the release. task-puttingpractice = practice session, task-puttingcompetition = competition session (prize money instruction).
-- Channels 1-34 are standard-distance channels (30 mm) and channels 35-56 short-distance channels (21.2 mm) (paper); the release gives no source/detector pairs or optode positions, so source and detector indices are the channel numbers (S<k>_D<k>). The paper's Table 1 lists MNI coordinates of channels 1-34 from 10 other participants.
-- Signals are band-pass filtered (0.01-0.1 Hz) and baseline-corrected per block (paper); the last block of some files ends early (trailing NaN samples, left out).
-- Channels that are zero in every sample of every block of a file (as released, no signal): sub-04 channels 39, 40, 43, 44; sub-17 channels 37, 38, 45, 46; sub-20 channels 51, 52 (all short-distance channels).
-
-## Source data, code and quality checks (version 1.0.1)
-
-
-## Paper and verification
-
-- Paper: https://doi.org/10.64898/2026.07.13.737385
-- Association with this dataset: confirmed (data statement: Zenodo dataset record of the same golf-putting fNIRS study / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.17499032 and doi 10.64898 [...]; N: 20 recorded, 3 could not be processed, 17 analysed / deposit 17 sub-* folders, 170 epoch recordings; task: putting practice and competition sessions (5 putts each) / deposit TaskName puttingpractice (85) and puttingcompetition (85); device: WOT-HS (NeU), 10 Hz, 56 channels (34 at 30 mm, 22 short at 21.2 mm), 730/850 nm / deposit NeU WOT-HS, 10 Hz, 56 channels (table export); authors: Hiyama R et al. (bioRxiv 2026) / deposit Authors: Hiyama, Ryosuke; Nakata, Norito; Inoue, Ren; Manai, Takahiro; Hirata, Tatsuo; Sato, Hiroki).
-- No copy of the paper in this deposit: the licence of the available copy (unknown) does not allow redistribution; citation and short quotes only.
-- Agrees (3): device.make (NeU); device.model (WOT-HS); device.sampling_rate_hz (10).
-- Filled in from the paper (2): NIRSPlacementScheme = montage according to the 10-20 system, over frontal cortex (see README) in *_nirs.json (170 files) (doi:10.64898/2026.07.13.737385, page 4, paragraph 12; rule: descriptive); EthicsApprovals = The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Aca [...] in dataset_description.json (doi:10.64898/2026.07.13.737385, page 3, paragraph 8).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (12): device.wavelengths_nm (730, 850); device.short_separation (yes); device.n_short (22); device.short_distance_mm (21.2); placement.sd_distance_mm (30, 21.2); placement.regions (frontal cortex); placement.digitized (no); placement.digitizer (Hitachi EZT-DM401 (on 10 separate registration participants)); participants.age_mean (21.3); participants.age_sd (1.3); participants.age_unit (years); participants.population (adults).
-- Disagrees (2): placement.n_channels: deposit 56, paper 34; participants.n: deposit 17, paper 20. The data were kept; see Known issues.
-- Ethics (paper): "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)" "approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)" (doi:10.64898/2026.07.13.737385, page 3, paragraph 8); consent: "all participants provided written informed consent prior to their participation".
-
-## Known issues
-
-- Paper/report check, placement.n_channels: the paper states 34 (doi:10.64898/2026.07.13.737385, page 4, paragraph 12); the deposited data show 56 (match note: 34 standard-distance channels + 22 short-distance channels = 56). The data were kept as released (raw data are the reference).
-- Paper/report check, participants.n: the paper states 20 (doi:10.64898/2026.07.13.737385, page 3 ; page 9, paragraph 8); the deposited data show 17 (match note: 20 recorded; 3 not processable; 17 analysed (= release)). The data were kept as released (raw data are the reference).
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 170 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (1 x (none), 1 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+From the paper: "The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128)". On consent, it states that "all participants provided written informed consent prior to their participation".

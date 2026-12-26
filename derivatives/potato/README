@@ -1,0 +1,3 @@
+# Processed golf-putting fNIRS epochs
+
+Oxy-Hb and Deoxy-Hb signals of 17 participants, 170 recordings (one 45 s epoch each), processed in POTATo by the original authors and converted to SNIRF. The README at the top of the dataset describes the source, processing, tasks, channels and ethics approval.

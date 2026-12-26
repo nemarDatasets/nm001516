@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label; the numbering follows the participant numbers of the source release (07, 09 and 11 have no data there)."
+  }
+}
