@@ -1,10 +1,15 @@
+1.1.2	2026-12-26
+  - README: corrected where the recordings are and filled in two missing folder names. CHANGES: corrected the entries about the folder moves.
+  - Marked 12 channel records that are nearly without signal as bad in 6 channel tables (sub-08 practice runs 1 and 2, sub-16 competition runs 2 to 5). No recording changed.
+
 1.1.1	2026-12-26
   - Documented observed epoch and focus durations, trailing padding and cohort exclusions for Zenodo 10.5281/zenodo.17499032.
   - Included the complete approval and consent sentence and clarified which hemoglobin signals were converted.
   - Regenerated NeuralReport for all 170 processed epochs and documented the event markers.
+  - Moved the recordings back from the derivative folder to sub-*/nirs/ at the top level, removed internal provenance fields from 170 sidecars, and marked 200 flat/zero channels bad across 30 files (sub-04, sub-17, sub-20).
 
 1.1.0	2026-12-26
-  - Moved all processed, epoched recordings from sub-*/nirs/ at the top level to , with its own derivative dataset_description.json. Signal files are unchanged.
+  - Moved all processed, epoched recordings from sub-*/nirs/ at the top level to a separate derivative folder with its own dataset_description.json (reversed in 1.1.1). Signal files are unchanged.
   - Described the POTATo processing in GeneratedBy and rewrote the README.
   - Removed a duplicated clause from EthicsApprovals and internal processing notes from the sidecars.
 
@@ -13,4 +18,3 @@
 
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
-  - Promoted the nested derivative folder  BIDS tree to repo root, stripped FactsProvenance from 170 sidecars, and marked 200 flat/zero channels bad across 30 files (sub-04, sub-17, sub-20).

@@ -1,113 +1,113 @@
-name	type	source	detector	wavelength_nominal	units	status
-S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	mM.mm	good
-S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	mM.mm	good
-S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	mM.mm	good
-S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	mM.mm	good
-S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	mM.mm	good
-S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	mM.mm	good
-S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	mM.mm	good
-S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	mM.mm	good
-S5_D5 hbo	NIRSCWHBO	S5	D5	n/a	mM.mm	good
-S5_D5 hbr	NIRSCWHBR	S5	D5	n/a	mM.mm	good
-S6_D6 hbo	NIRSCWHBO	S6	D6	n/a	mM.mm	good
-S6_D6 hbr	NIRSCWHBR	S6	D6	n/a	mM.mm	good
-S7_D7 hbo	NIRSCWHBO	S7	D7	n/a	mM.mm	good
-S7_D7 hbr	NIRSCWHBR	S7	D7	n/a	mM.mm	good
-S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	mM.mm	good
-S8_D8 hbr	NIRSCWHBR	S8	D8	n/a	mM.mm	good
-S9_D9 hbo	NIRSCWHBO	S9	D9	n/a	mM.mm	good
-S9_D9 hbr	NIRSCWHBR	S9	D9	n/a	mM.mm	good
-S10_D10 hbo	NIRSCWHBO	S10	D10	n/a	mM.mm	good
-S10_D10 hbr	NIRSCWHBR	S10	D10	n/a	mM.mm	good
-S11_D11 hbo	NIRSCWHBO	S11	D11	n/a	mM.mm	good
-S11_D11 hbr	NIRSCWHBR	S11	D11	n/a	mM.mm	good
-S12_D12 hbo	NIRSCWHBO	S12	D12	n/a	mM.mm	good
-S12_D12 hbr	NIRSCWHBR	S12	D12	n/a	mM.mm	good
-S13_D13 hbo	NIRSCWHBO	S13	D13	n/a	mM.mm	good
-S13_D13 hbr	NIRSCWHBR	S13	D13	n/a	mM.mm	good
-S14_D14 hbo	NIRSCWHBO	S14	D14	n/a	mM.mm	good
-S14_D14 hbr	NIRSCWHBR	S14	D14	n/a	mM.mm	good
-S15_D15 hbo	NIRSCWHBO	S15	D15	n/a	mM.mm	good
-S15_D15 hbr	NIRSCWHBR	S15	D15	n/a	mM.mm	good
-S16_D16 hbo	NIRSCWHBO	S16	D16	n/a	mM.mm	good
-S16_D16 hbr	NIRSCWHBR	S16	D16	n/a	mM.mm	good
-S17_D17 hbo	NIRSCWHBO	S17	D17	n/a	mM.mm	good
-S17_D17 hbr	NIRSCWHBR	S17	D17	n/a	mM.mm	good
-S18_D18 hbo	NIRSCWHBO	S18	D18	n/a	mM.mm	good
-S18_D18 hbr	NIRSCWHBR	S18	D18	n/a	mM.mm	good
-S19_D19 hbo	NIRSCWHBO	S19	D19	n/a	mM.mm	good
-S19_D19 hbr	NIRSCWHBR	S19	D19	n/a	mM.mm	good
-S20_D20 hbo	NIRSCWHBO	S20	D20	n/a	mM.mm	good
-S20_D20 hbr	NIRSCWHBR	S20	D20	n/a	mM.mm	good
-S21_D21 hbo	NIRSCWHBO	S21	D21	n/a	mM.mm	good
-S21_D21 hbr	NIRSCWHBR	S21	D21	n/a	mM.mm	good
-S22_D22 hbo	NIRSCWHBO	S22	D22	n/a	mM.mm	good
-S22_D22 hbr	NIRSCWHBR	S22	D22	n/a	mM.mm	good
-S23_D23 hbo	NIRSCWHBO	S23	D23	n/a	mM.mm	good
-S23_D23 hbr	NIRSCWHBR	S23	D23	n/a	mM.mm	good
-S24_D24 hbo	NIRSCWHBO	S24	D24	n/a	mM.mm	good
-S24_D24 hbr	NIRSCWHBR	S24	D24	n/a	mM.mm	good
-S25_D25 hbo	NIRSCWHBO	S25	D25	n/a	mM.mm	good
-S25_D25 hbr	NIRSCWHBR	S25	D25	n/a	mM.mm	good
-S26_D26 hbo	NIRSCWHBO	S26	D26	n/a	mM.mm	good
-S26_D26 hbr	NIRSCWHBR	S26	D26	n/a	mM.mm	good
-S27_D27 hbo	NIRSCWHBO	S27	D27	n/a	mM.mm	good
-S27_D27 hbr	NIRSCWHBR	S27	D27	n/a	mM.mm	good
-S28_D28 hbo	NIRSCWHBO	S28	D28	n/a	mM.mm	good
-S28_D28 hbr	NIRSCWHBR	S28	D28	n/a	mM.mm	good
-S29_D29 hbo	NIRSCWHBO	S29	D29	n/a	mM.mm	good
-S29_D29 hbr	NIRSCWHBR	S29	D29	n/a	mM.mm	good
-S30_D30 hbo	NIRSCWHBO	S30	D30	n/a	mM.mm	good
-S30_D30 hbr	NIRSCWHBR	S30	D30	n/a	mM.mm	good
-S31_D31 hbo	NIRSCWHBO	S31	D31	n/a	mM.mm	good
-S31_D31 hbr	NIRSCWHBR	S31	D31	n/a	mM.mm	good
-S32_D32 hbo	NIRSCWHBO	S32	D32	n/a	mM.mm	good
-S32_D32 hbr	NIRSCWHBR	S32	D32	n/a	mM.mm	good
-S33_D33 hbo	NIRSCWHBO	S33	D33	n/a	mM.mm	good
-S33_D33 hbr	NIRSCWHBR	S33	D33	n/a	mM.mm	good
-S34_D34 hbo	NIRSCWHBO	S34	D34	n/a	mM.mm	good
-S34_D34 hbr	NIRSCWHBR	S34	D34	n/a	mM.mm	good
-S35_D35 hbo	NIRSCWHBO	S35	D35	n/a	mM.mm	good
-S35_D35 hbr	NIRSCWHBR	S35	D35	n/a	mM.mm	good
-S36_D36 hbo	NIRSCWHBO	S36	D36	n/a	mM.mm	good
-S36_D36 hbr	NIRSCWHBR	S36	D36	n/a	mM.mm	good
-S37_D37 hbo	NIRSCWHBO	S37	D37	n/a	mM.mm	good
-S37_D37 hbr	NIRSCWHBR	S37	D37	n/a	mM.mm	good
-S38_D38 hbo	NIRSCWHBO	S38	D38	n/a	mM.mm	good
-S38_D38 hbr	NIRSCWHBR	S38	D38	n/a	mM.mm	good
-S39_D39 hbo	NIRSCWHBO	S39	D39	n/a	mM.mm	good
-S39_D39 hbr	NIRSCWHBR	S39	D39	n/a	mM.mm	good
-S40_D40 hbo	NIRSCWHBO	S40	D40	n/a	mM.mm	good
-S40_D40 hbr	NIRSCWHBR	S40	D40	n/a	mM.mm	good
-S41_D41 hbo	NIRSCWHBO	S41	D41	n/a	mM.mm	good
-S41_D41 hbr	NIRSCWHBR	S41	D41	n/a	mM.mm	good
-S42_D42 hbo	NIRSCWHBO	S42	D42	n/a	mM.mm	good
-S42_D42 hbr	NIRSCWHBR	S42	D42	n/a	mM.mm	good
-S43_D43 hbo	NIRSCWHBO	S43	D43	n/a	mM.mm	good
-S43_D43 hbr	NIRSCWHBR	S43	D43	n/a	mM.mm	good
-S44_D44 hbo	NIRSCWHBO	S44	D44	n/a	mM.mm	good
-S44_D44 hbr	NIRSCWHBR	S44	D44	n/a	mM.mm	good
-S45_D45 hbo	NIRSCWHBO	S45	D45	n/a	mM.mm	good
-S45_D45 hbr	NIRSCWHBR	S45	D45	n/a	mM.mm	good
-S46_D46 hbo	NIRSCWHBO	S46	D46	n/a	mM.mm	good
-S46_D46 hbr	NIRSCWHBR	S46	D46	n/a	mM.mm	good
-S47_D47 hbo	NIRSCWHBO	S47	D47	n/a	mM.mm	good
-S47_D47 hbr	NIRSCWHBR	S47	D47	n/a	mM.mm	good
-S48_D48 hbo	NIRSCWHBO	S48	D48	n/a	mM.mm	good
-S48_D48 hbr	NIRSCWHBR	S48	D48	n/a	mM.mm	good
-S49_D49 hbo	NIRSCWHBO	S49	D49	n/a	mM.mm	good
-S49_D49 hbr	NIRSCWHBR	S49	D49	n/a	mM.mm	good
-S50_D50 hbo	NIRSCWHBO	S50	D50	n/a	mM.mm	good
-S50_D50 hbr	NIRSCWHBR	S50	D50	n/a	mM.mm	good
-S51_D51 hbo	NIRSCWHBO	S51	D51	n/a	mM.mm	good
-S51_D51 hbr	NIRSCWHBR	S51	D51	n/a	mM.mm	good
-S52_D52 hbo	NIRSCWHBO	S52	D52	n/a	mM.mm	good
-S52_D52 hbr	NIRSCWHBR	S52	D52	n/a	mM.mm	good
-S53_D53 hbo	NIRSCWHBO	S53	D53	n/a	mM.mm	good
-S53_D53 hbr	NIRSCWHBR	S53	D53	n/a	mM.mm	good
-S54_D54 hbo	NIRSCWHBO	S54	D54	n/a	mM.mm	good
-S54_D54 hbr	NIRSCWHBR	S54	D54	n/a	mM.mm	good
-S55_D55 hbo	NIRSCWHBO	S55	D55	n/a	mM.mm	good
-S55_D55 hbr	NIRSCWHBR	S55	D55	n/a	mM.mm	good
-S56_D56 hbo	NIRSCWHBO	S56	D56	n/a	mM.mm	good
-S56_D56 hbr	NIRSCWHBR	S56	D56	n/a	mM.mm	good
+name	type	source	detector	wavelength_nominal	units	status	status_description
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	mM.mm	good	n/a
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	mM.mm	good	n/a
+S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	mM.mm	good	n/a
+S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	mM.mm	good	n/a
+S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	mM.mm	good	n/a
+S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	mM.mm	good	n/a
+S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	mM.mm	good	n/a
+S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	mM.mm	good	n/a
+S5_D5 hbo	NIRSCWHBO	S5	D5	n/a	mM.mm	good	n/a
+S5_D5 hbr	NIRSCWHBR	S5	D5	n/a	mM.mm	good	n/a
+S6_D6 hbo	NIRSCWHBO	S6	D6	n/a	mM.mm	good	n/a
+S6_D6 hbr	NIRSCWHBR	S6	D6	n/a	mM.mm	good	n/a
+S7_D7 hbo	NIRSCWHBO	S7	D7	n/a	mM.mm	good	n/a
+S7_D7 hbr	NIRSCWHBR	S7	D7	n/a	mM.mm	good	n/a
+S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	mM.mm	good	n/a
+S8_D8 hbr	NIRSCWHBR	S8	D8	n/a	mM.mm	good	n/a
+S9_D9 hbo	NIRSCWHBO	S9	D9	n/a	mM.mm	good	n/a
+S9_D9 hbr	NIRSCWHBR	S9	D9	n/a	mM.mm	good	n/a
+S10_D10 hbo	NIRSCWHBO	S10	D10	n/a	mM.mm	good	n/a
+S10_D10 hbr	NIRSCWHBR	S10	D10	n/a	mM.mm	good	n/a
+S11_D11 hbo	NIRSCWHBO	S11	D11	n/a	mM.mm	good	n/a
+S11_D11 hbr	NIRSCWHBR	S11	D11	n/a	mM.mm	good	n/a
+S12_D12 hbo	NIRSCWHBO	S12	D12	n/a	mM.mm	good	n/a
+S12_D12 hbr	NIRSCWHBR	S12	D12	n/a	mM.mm	good	n/a
+S13_D13 hbo	NIRSCWHBO	S13	D13	n/a	mM.mm	good	n/a
+S13_D13 hbr	NIRSCWHBR	S13	D13	n/a	mM.mm	good	n/a
+S14_D14 hbo	NIRSCWHBO	S14	D14	n/a	mM.mm	good	n/a
+S14_D14 hbr	NIRSCWHBR	S14	D14	n/a	mM.mm	good	n/a
+S15_D15 hbo	NIRSCWHBO	S15	D15	n/a	mM.mm	good	n/a
+S15_D15 hbr	NIRSCWHBR	S15	D15	n/a	mM.mm	good	n/a
+S16_D16 hbo	NIRSCWHBO	S16	D16	n/a	mM.mm	good	n/a
+S16_D16 hbr	NIRSCWHBR	S16	D16	n/a	mM.mm	good	n/a
+S17_D17 hbo	NIRSCWHBO	S17	D17	n/a	mM.mm	good	n/a
+S17_D17 hbr	NIRSCWHBR	S17	D17	n/a	mM.mm	good	n/a
+S18_D18 hbo	NIRSCWHBO	S18	D18	n/a	mM.mm	good	n/a
+S18_D18 hbr	NIRSCWHBR	S18	D18	n/a	mM.mm	good	n/a
+S19_D19 hbo	NIRSCWHBO	S19	D19	n/a	mM.mm	good	n/a
+S19_D19 hbr	NIRSCWHBR	S19	D19	n/a	mM.mm	good	n/a
+S20_D20 hbo	NIRSCWHBO	S20	D20	n/a	mM.mm	good	n/a
+S20_D20 hbr	NIRSCWHBR	S20	D20	n/a	mM.mm	good	n/a
+S21_D21 hbo	NIRSCWHBO	S21	D21	n/a	mM.mm	good	n/a
+S21_D21 hbr	NIRSCWHBR	S21	D21	n/a	mM.mm	good	n/a
+S22_D22 hbo	NIRSCWHBO	S22	D22	n/a	mM.mm	good	n/a
+S22_D22 hbr	NIRSCWHBR	S22	D22	n/a	mM.mm	good	n/a
+S23_D23 hbo	NIRSCWHBO	S23	D23	n/a	mM.mm	good	n/a
+S23_D23 hbr	NIRSCWHBR	S23	D23	n/a	mM.mm	good	n/a
+S24_D24 hbo	NIRSCWHBO	S24	D24	n/a	mM.mm	good	n/a
+S24_D24 hbr	NIRSCWHBR	S24	D24	n/a	mM.mm	good	n/a
+S25_D25 hbo	NIRSCWHBO	S25	D25	n/a	mM.mm	good	n/a
+S25_D25 hbr	NIRSCWHBR	S25	D25	n/a	mM.mm	good	n/a
+S26_D26 hbo	NIRSCWHBO	S26	D26	n/a	mM.mm	good	n/a
+S26_D26 hbr	NIRSCWHBR	S26	D26	n/a	mM.mm	good	n/a
+S27_D27 hbo	NIRSCWHBO	S27	D27	n/a	mM.mm	good	n/a
+S27_D27 hbr	NIRSCWHBR	S27	D27	n/a	mM.mm	good	n/a
+S28_D28 hbo	NIRSCWHBO	S28	D28	n/a	mM.mm	good	n/a
+S28_D28 hbr	NIRSCWHBR	S28	D28	n/a	mM.mm	good	n/a
+S29_D29 hbo	NIRSCWHBO	S29	D29	n/a	mM.mm	good	n/a
+S29_D29 hbr	NIRSCWHBR	S29	D29	n/a	mM.mm	good	n/a
+S30_D30 hbo	NIRSCWHBO	S30	D30	n/a	mM.mm	good	n/a
+S30_D30 hbr	NIRSCWHBR	S30	D30	n/a	mM.mm	good	n/a
+S31_D31 hbo	NIRSCWHBO	S31	D31	n/a	mM.mm	good	n/a
+S31_D31 hbr	NIRSCWHBR	S31	D31	n/a	mM.mm	good	n/a
+S32_D32 hbo	NIRSCWHBO	S32	D32	n/a	mM.mm	good	n/a
+S32_D32 hbr	NIRSCWHBR	S32	D32	n/a	mM.mm	good	n/a
+S33_D33 hbo	NIRSCWHBO	S33	D33	n/a	mM.mm	good	n/a
+S33_D33 hbr	NIRSCWHBR	S33	D33	n/a	mM.mm	good	n/a
+S34_D34 hbo	NIRSCWHBO	S34	D34	n/a	mM.mm	good	n/a
+S34_D34 hbr	NIRSCWHBR	S34	D34	n/a	mM.mm	good	n/a
+S35_D35 hbo	NIRSCWHBO	S35	D35	n/a	mM.mm	good	n/a
+S35_D35 hbr	NIRSCWHBR	S35	D35	n/a	mM.mm	good	n/a
+S36_D36 hbo	NIRSCWHBO	S36	D36	n/a	mM.mm	good	n/a
+S36_D36 hbr	NIRSCWHBR	S36	D36	n/a	mM.mm	good	n/a
+S37_D37 hbo	NIRSCWHBO	S37	D37	n/a	mM.mm	good	n/a
+S37_D37 hbr	NIRSCWHBR	S37	D37	n/a	mM.mm	good	n/a
+S38_D38 hbo	NIRSCWHBO	S38	D38	n/a	mM.mm	good	n/a
+S38_D38 hbr	NIRSCWHBR	S38	D38	n/a	mM.mm	good	n/a
+S39_D39 hbo	NIRSCWHBO	S39	D39	n/a	mM.mm	good	n/a
+S39_D39 hbr	NIRSCWHBR	S39	D39	n/a	mM.mm	good	n/a
+S40_D40 hbo	NIRSCWHBO	S40	D40	n/a	mM.mm	good	n/a
+S40_D40 hbr	NIRSCWHBR	S40	D40	n/a	mM.mm	good	n/a
+S41_D41 hbo	NIRSCWHBO	S41	D41	n/a	mM.mm	good	n/a
+S41_D41 hbr	NIRSCWHBR	S41	D41	n/a	mM.mm	good	n/a
+S42_D42 hbo	NIRSCWHBO	S42	D42	n/a	mM.mm	good	n/a
+S42_D42 hbr	NIRSCWHBR	S42	D42	n/a	mM.mm	good	n/a
+S43_D43 hbo	NIRSCWHBO	S43	D43	n/a	mM.mm	good	n/a
+S43_D43 hbr	NIRSCWHBR	S43	D43	n/a	mM.mm	good	n/a
+S44_D44 hbo	NIRSCWHBO	S44	D44	n/a	mM.mm	good	n/a
+S44_D44 hbr	NIRSCWHBR	S44	D44	n/a	mM.mm	good	n/a
+S45_D45 hbo	NIRSCWHBO	S45	D45	n/a	mM.mm	good	n/a
+S45_D45 hbr	NIRSCWHBR	S45	D45	n/a	mM.mm	good	n/a
+S46_D46 hbo	NIRSCWHBO	S46	D46	n/a	mM.mm	bad	nearly no signal (standard deviation below 2% of the recording median)
+S46_D46 hbr	NIRSCWHBR	S46	D46	n/a	mM.mm	bad	nearly no signal (standard deviation below 2% of the recording median)
+S47_D47 hbo	NIRSCWHBO	S47	D47	n/a	mM.mm	good	n/a
+S47_D47 hbr	NIRSCWHBR	S47	D47	n/a	mM.mm	good	n/a
+S48_D48 hbo	NIRSCWHBO	S48	D48	n/a	mM.mm	good	n/a
+S48_D48 hbr	NIRSCWHBR	S48	D48	n/a	mM.mm	good	n/a
+S49_D49 hbo	NIRSCWHBO	S49	D49	n/a	mM.mm	good	n/a
+S49_D49 hbr	NIRSCWHBR	S49	D49	n/a	mM.mm	good	n/a
+S50_D50 hbo	NIRSCWHBO	S50	D50	n/a	mM.mm	good	n/a
+S50_D50 hbr	NIRSCWHBR	S50	D50	n/a	mM.mm	good	n/a
+S51_D51 hbo	NIRSCWHBO	S51	D51	n/a	mM.mm	good	n/a
+S51_D51 hbr	NIRSCWHBR	S51	D51	n/a	mM.mm	good	n/a
+S52_D52 hbo	NIRSCWHBO	S52	D52	n/a	mM.mm	good	n/a
+S52_D52 hbr	NIRSCWHBR	S52	D52	n/a	mM.mm	good	n/a
+S53_D53 hbo	NIRSCWHBO	S53	D53	n/a	mM.mm	good	n/a
+S53_D53 hbr	NIRSCWHBR	S53	D53	n/a	mM.mm	good	n/a
+S54_D54 hbo	NIRSCWHBO	S54	D54	n/a	mM.mm	good	n/a
+S54_D54 hbr	NIRSCWHBR	S54	D54	n/a	mM.mm	good	n/a
+S55_D55 hbo	NIRSCWHBO	S55	D55	n/a	mM.mm	good	n/a
+S55_D55 hbr	NIRSCWHBR	S55	D55	n/a	mM.mm	good	n/a
+S56_D56 hbo	NIRSCWHBO	S56	D56	n/a	mM.mm	good	n/a
+S56_D56 hbr	NIRSCWHBR	S56	D56	n/a	mM.mm	good	n/a

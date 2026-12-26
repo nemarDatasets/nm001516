@@ -2,7 +2,7 @@
 
 This is a derivative dataset. It holds processed, epoched frontal-cortex fNIRS signals (Oxy-Hb and Deoxy-Hb) from 17 participants who putted golf balls in a practice session and in a competition session with prize money. There are 170 recordings in SNIRF format, 2.1266 hours in total, with 112 channels each (56 measurement channels x 2 hemoglobin types) sampled at 10 Hz.
 
-The archive `Golf_Putting_Experiment.zip` contains 17 data arrays and 17 matching MATLAB header files. All 17 pairs contributed to this conversion. The source release has no continuous or optical (raw) recordings, so there are no `sub-*` folders at the top level. All signals are in ``.
+The archive `Golf_Putting_Experiment.zip` contains 17 data arrays and 17 matching MATLAB header files. All 17 pairs contributed to this conversion. The source release has no continuous or optical (raw) recordings, so all signals here are processed. They are in the `sub-*/nirs/` folders at the top level.
 
 ## Source
 
@@ -14,7 +14,7 @@ Please cite both the record and the paper.
 
 ## Layout
 
-- ``: the processed recordings as a BIDS derivative, with its own `dataset_description.json` (`DatasetType` "derivative"), `participants.tsv` and one `nirs/` folder per subject.
+- `sub-*/nirs/`: the processed recordings, one `nirs/` folder per subject. The root `dataset_description.json` declares the dataset a derivative (`DatasetType` "derivative").
 - `derivatives/neuralreport/`: automated signal quality report on the same 170 recordings.
 
 ## Processing done by the original authors
@@ -64,3 +64,5 @@ Hiyama et al. report the following in the preprint cited above.
 ## Signal quality
 
 During full-dataset QC, 200 flat/zero channels across 30 recordings (`sub-04`, `sub-17`, and `sub-20`, `task-puttingcompetition` and `task-puttingpractice` runs 1-5) were marked `status="bad"` with `status_description="Flat/zero signal detected during full-dataset QC"` in their corresponding `*_channels.tsv` files.
+
+A later measurement of all 170 recordings found channel records that are not zero but nearly without signal: their standard deviation is below 2% of the median of the nonzero channels in the same recording. Twelve of them are now also marked `bad`: `S17_D17` (hbo and hbr) in `sub-08`, `task-puttingpractice` runs 1 and 2, and `S46_D46` (hbo and hbr) in `sub-16`, `task-puttingcompetition` runs 2 to 5. One more meets the same limit and is still marked `good`: `S46_D46` hbo in `sub-08`, `task-puttingcompetition` run 4.
