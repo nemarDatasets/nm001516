@@ -60,3 +60,7 @@ These parts of the source release stay available from the Zenodo record:
 Hiyama et al. report the following in the preprint cited above.
 
 > The Ethics Committee of Shibaura Institute of Technology approved the study protocol (Application No. 19-008, Toyosu Academic Affairs Division Document No. 19128), and all participants provided written informed consent prior to their participation.
+
+## Signal quality
+
+During full-dataset QC, 200 flat/zero channels across 30 recordings (`sub-04`, `sub-17`, and `sub-20`, `task-puttingcompetition` and `task-puttingpractice` runs 1-5) were marked `status="bad"` with `status_description="Flat/zero signal detected during full-dataset QC"` in their corresponding `*_channels.tsv` files.
