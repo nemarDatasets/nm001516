@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "A derivative fNIRS dataset of processed, epoched frontal-cortex Oxy-Hb and Deoxy-Hb signals from 17 participants performing golf putting in a practice session and in a competition session with prize money, which created psychological pressure. It contains 170 SNIRF recordings with 112 channels sampled at 10 Hz, converted to BIDS from the original Zenodo release. Only the processed epochs are included; continuous and raw optical recordings are not part of the release.",
-  "methods_description": "Participants performed five putting trials in each of two sessions (practice and competition) while fNIRS was recorded with a NeU WOT-HS device (730 and 850 nm). Signals were processed in POTATo 3.8.51: modified Beer-Lambert conversion, 0.01-0.1 Hz third-order Butterworth band-pass filtering, skin blood flow separation, segmentation into 45 s epochs around a 10 s focus period, and 2 s pre-focus baseline subtraction.",
+  "description": "A derivative fNIRS dataset of processed, epoched frontal-cortex Oxy-Hb and Deoxy-Hb signals from 17 participants performing golf putting in a practice session and in a competition session with prize money. It contains 170 SNIRF recordings with 56 measurement channels sampled at 10 Hz, converted to BIDS from a previously released Zenodo record. The data support study of prefrontal activation related to putting performance under psychological pressure.",
+  "methods_description": "Data were recorded with a NeU WOT-HS fNIRS system (730 and 850 nm) at 10 Hz using the 10-20 system with channel 18 at the center. Signals were processed in POTATo 3.8.51: modified Beer-Lambert conversion, third-order Butterworth band-pass filtering (0.01-0.1 Hz), and segmentation into nominal 45 s epochs with a 2 s pre-focus baseline. Each session consisted of 5 putting trials, each with a 10 s focus period.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,7 +58,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "SNIRF"
+      "term": "motor performance"
     }
   ],
   "related_identifiers": [
@@ -105,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fb737d0d80a2baf31a74913f4a91191a62db570f762e9593fe6a9edf17fbf6ca"
+  "source_hash": "c51cdf13fcc5f8f3e6cf7fafe644e33e6cbffbf1246c324bb6fe3f5775a25d4a"
 }
