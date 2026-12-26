@@ -1,3 +1,0 @@
-# Processed golf-putting fNIRS epochs
-
-The authors processed the fNIRS data in POTATo. The 170 SNIRF files hold separate Oxy-Hb and Deoxy-Hb epochs from 17 participants. Each epoch spans 42.9–46.2 s at 10 Hz. See the top-level README.md for source, processing, tasks, channels and ethics.
