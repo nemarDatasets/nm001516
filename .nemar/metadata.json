@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortex activation in 17 healthy male participants performing golf putting under practice and psychological-pressure (competition) conditions. The released data are hemoglobin concentration signals (HbO/HbR) preprocessed with POTATo and segmented into 45 s epochs around a 10 s focus period. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
-  "methods_description": "fNIRS was recorded at 10 Hz with a NeU WOT-HS device during golf putting practice and competition tasks. Optical signals were converted to hemoglobin concentration using the modified Beer-Lambert law in POTATo, band-pass filtered (0.01-0.1 Hz, third-order Butterworth), and corrected for skin blood flow. They were then segmented into 45 s epochs (2 s before to 33 s after the onset of the 10 s focus period) with the 2 s pre-focus baseline subtracted.",
+  "description": "A derivative fNIRS dataset of processed, epoched frontal-cortex Oxy-Hb and Deoxy-Hb signals from 17 participants performing golf putting in a practice session and in a competition session with prize money, which created psychological pressure. It contains 170 SNIRF recordings with 112 channels sampled at 10 Hz, converted to BIDS from the original Zenodo release. Only the processed epochs are included; continuous and raw optical recordings are not part of the release.",
+  "methods_description": "Participants performed five putting trials in each of two sessions (practice and competition) while fNIRS was recorded with a NeU WOT-HS device (730 and 850 nm). Signals were processed in POTATo 3.8.51: modified Beer-Lambert conversion, 0.01-0.1 Hz third-order Butterworth band-pass filtering, skin blood flow separation, segmentation into 45 s epochs around a 10 s focus period, and 2 s pre-focus baseline subtraction.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,7 +58,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "motor performance"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -85,9 +85,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Japan Society for the Promotion of Science, 20K11367"
-    },
-    {
       "funder_name": "Japan Society for the Promotion of Science",
       "award_number": "JP20K11367"
     }
@@ -108,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "97cf9f99fdadf2cdcc529584f6fa88775a77981ffdc6dfb9cdd6c657d83b3b53"
+  "source_hash": "fb737d0d80a2baf31a74913f4a91191a62db570f762e9593fe6a9edf17fbf6ca"
 }
