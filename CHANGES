@@ -4,7 +4,7 @@
   - Regenerated NeuralReport for all 170 processed epochs and documented the event markers.
 
 1.1.0	2026-12-26
-  - Moved all processed, epoched recordings from sub-*/nirs/ at the top level to derivatives/potato/, with its own derivative dataset_description.json. Signal files are unchanged.
+  - Moved all processed, epoched recordings from sub-*/nirs/ at the top level to , with its own derivative dataset_description.json. Signal files are unchanged.
   - Described the POTATo processing in GeneratedBy and rewrote the README.
   - Removed a duplicated clause from EthicsApprovals and internal processing notes from the sidecars.
 

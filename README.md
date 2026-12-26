@@ -2,7 +2,7 @@
 
 This is a derivative dataset. It holds processed, epoched frontal-cortex fNIRS signals (Oxy-Hb and Deoxy-Hb) from 17 participants who putted golf balls in a practice session and in a competition session with prize money. There are 170 recordings in SNIRF format, 2.1266 hours in total, with 112 channels each (56 measurement channels x 2 hemoglobin types) sampled at 10 Hz.
 
-The archive `Golf_Putting_Experiment.zip` contains 17 data arrays and 17 matching MATLAB header files. All 17 pairs contributed to this conversion. The source release has no continuous or optical (raw) recordings, so there are no `sub-*` folders at the top level. All signals are in `derivatives/potato/`.
+The archive `Golf_Putting_Experiment.zip` contains 17 data arrays and 17 matching MATLAB header files. All 17 pairs contributed to this conversion. The source release has no continuous or optical (raw) recordings, so there are no `sub-*` folders at the top level. All signals are in ``.
 
 ## Source
 
@@ -14,7 +14,7 @@ Please cite both the record and the paper.
 
 ## Layout
 
-- `derivatives/potato/`: the processed recordings as a BIDS derivative, with its own `dataset_description.json` (`DatasetType` "derivative"), `participants.tsv` and one `nirs/` folder per subject.
+- ``: the processed recordings as a BIDS derivative, with its own `dataset_description.json` (`DatasetType` "derivative"), `participants.tsv` and one `nirs/` folder per subject.
 - `derivatives/neuralreport/`: automated signal quality report on the same 170 recordings.
 
 ## Processing done by the original authors
