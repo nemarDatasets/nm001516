@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset",
-  "description": "A derivative fNIRS dataset of processed, epoched frontal-cortex Oxy-Hb and Deoxy-Hb signals from 17 participants performing golf putting in a practice session and in a competition session with prize money. It contains 170 SNIRF recordings with 56 measurement channels sampled at 10 Hz. It was converted to BIDS from a Zenodo release to study prefrontal activation under psychological pressure.",
-  "methods_description": "Recordings used a NeU WOT-HS fNIRS device (730 and 850 nm) with channels placed according to the 10-20 system. Participants completed 5 putting trials per session. Signals were processed in POTATo 3.8.51 with the modified Beer-Lambert law and a 0.01-0.1 Hz third-order Butterworth band-pass filter. Superficial and deep components were separated, and signals were epoched into about 45 s segments with a 2 s pre-focus baseline.",
+  "description": "Processed, epoched frontal-cortex fNIRS recordings (Oxy-Hb and Deoxy-Hb) from 17 participants performing golf putting in a practice session and in a competition session with prize money, which was designed to induce psychological pressure. The dataset includes 170 SNIRF recordings with 56 measurement channels per hemoglobin type, sampled at 10 Hz. It is a BIDS derivative of a Zenodo release and includes signal quality annotations.",
+  "methods_description": "Recordings used a NeU WOT-HS fNIRS system (730 and 850 nm) with channels placed over the frontal cortex using the 10-20 system. Signals were processed in POTATo: modified Beer-Lambert conversion, a 0.01-0.1 Hz third-order Butterworth band-pass filter, superficial/deep separation for channels 1-34, segmentation into roughly 45 s epochs, and 2 s pre-focus baseline subtraction. Each session had 5 putting trials with a 10 s focus period.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -52,15 +52,13 @@
       "term": "psychological pressure"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "sports performance"
+      "term": "motor performance"
     }
   ],
   "related_identifiers": [
@@ -107,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9f96dfc7d642854246993eb4afb6df4f880f5f5ad75a711bc04691304f2361b0"
+  "source_hash": "6f488b159a572775b07e28e937f165046b7d42ea0a18294f0d6e26641b8066ea"
 }
