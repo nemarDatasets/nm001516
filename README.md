@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001516-blue)](https://doi.org/10.82901/nemar.nm001516)
+
 # Frontal Cortex Activation During Golf Putting Under Psychological Pressure: fNIRS Dataset
 
 This is a derivative dataset. It holds processed, epoched frontal-cortex fNIRS signals (Oxy-Hb and Deoxy-Hb) from 17 participants who putted golf balls in a practice session and in a competition session with prize money. There are 170 recordings in SNIRF format, 2.1266 hours in total, with 112 channels each (56 measurement channels x 2 hemoglobin types) sampled at 10 Hz.
